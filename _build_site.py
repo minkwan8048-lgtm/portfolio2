@@ -40,7 +40,7 @@ ITEMS = [
     dict(id="dimension", g=0, tag="PROJECT PORTFOLIO", meta="11 pages", title="디멘션 던전",
          desc="1HP로 10분을 버티는 일일 숙제 던전. 컨셉에서 전투로, 전투에서 밸런싱으로.",
          href="assets/pdfs/dimension.pdf", cta="PDF 보기"),
-    dict(id="wartochess", g=1, tag="PERSONAL PROJECT", meta="15 pages", title="워토체스",
+    dict(id="wartochess", g=1, tag="PERSONAL PROJECT", meta="14 pages", title="워토체스",
          desc="혼자 만든 3인 난전 현대전 오토배틀러. 재미의 방향 세 가지와 그에 맞춘 규칙, 수치 검증.",
          href="assets/pdfs/wartochess.pdf", cta="PDF 보기", video="wartochess.html"),
 ]
