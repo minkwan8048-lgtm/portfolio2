@@ -159,7 +159,7 @@ def cells(it):
 
 
 def card(it):
-    return (f'<article class="card"><div class="cv" style="--img:url(assets/covers/{it["id"]}.png)">'
+    return (f'<article class="card"><div class="cv" style="--img:url(assets/covers/{it["id"]}.png?v=1210b)">'
             f'<span class="chip en">{it["tag"]}</span><h3>{it["title"]}</h3><p>{it["desc"]}</p></div>'
             f'<div class="row">{cells(it)}</div></article>')
 
